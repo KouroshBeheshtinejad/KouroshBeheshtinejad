@@ -65,3 +65,7 @@ Also interested in: AI safety and reliability, AI for cybersecurity, computer vi
 </details>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Open to research collaborations and AI/ML engineering opportunities"></p>
+
+<p align="center">
+  <b>Contact:</b> <a href="mailto:kouroshbeheshtinejad@gmail.com">kouroshbeheshtinejad@gmail.com</a>
+</p>
